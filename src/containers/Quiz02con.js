@@ -12,7 +12,7 @@ function Quiz02con(){
     }
 
     return(<>
-        <Quiz02con msg={msg} onIn={onIn} onOut={onOut}/>
+        <Quiz02com msg={msg} onIn={onIn} onOut={onOut}/>
     </>)
 }
 export default Quiz02con;

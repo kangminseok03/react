@@ -7,7 +7,6 @@ import Quiz02con from './containers/Quiz02con';
 
 function App() {
   return (<>
-    실행 되나????
     <Quiz02con />
     <hr />
     <Quiz01con />
