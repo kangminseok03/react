@@ -1,6 +1,6 @@
 function Quiz02com( props ){
     console.log( props.msg )
-    const {msg:mm, onIn, onOut } = props
+    const {msg:mm,onIn,onOut } = props
     let message = "";
     if(mm === "")
         message = <b>아무값 없음</b>;
